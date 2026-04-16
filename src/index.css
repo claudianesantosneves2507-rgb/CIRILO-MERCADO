@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Georgia", serif;
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+
+  --color-primary: #1B5E20;
+  --color-primary-light: #2E7D32;
+  --color-secondary: #FFFFFF;
+  --color-bg: #FFFFFF;
+  --color-accent: #333333;
+  --color-text: #1A1A1A;
+  --color-text-muted: #666666;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-text font-sans scroll-smooth;
+  }
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.card-shadow {
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+}
+
